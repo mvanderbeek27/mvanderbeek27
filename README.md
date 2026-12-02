@@ -12,4 +12,4 @@ CS, math and data science at Siena University, graduating May 2027. I research L
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/maxwell-vanderbeek)
+[Portfolio](https://maxwell-vanderbeek.me) | [LinkedIn](https://linkedin.com/in/maxwell-vanderbeek)
