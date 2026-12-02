@@ -4,7 +4,7 @@ CS, math and data science at Siena University, graduating May 2027. I research L
 
 ## Selected work
 
-- **[ScheduleBuild](https://www.schedulebuild.org)**: founder and sole developer. Students bring conflict-free schedules to advising, advisors approve in the meeting, and schools see demand. Piloting at Siena. Code is private.
+- **[ScheduleBuild](https://www.schedulebuild.org)**: founder and sole developer. Students bring conflict-free schedules to advising, advisors approve in the meeting, and schools see demand. Code is private.
 - **[LLM_Router](https://github.com/mvanderbeek27/LLM_Router)**: sends each prompt to the smallest model that can answer it well. 37% less generation energy than always using the largest model, over 19,952 held-out prompts.
 - **[TREC 2025 DRAGUN RAG system](https://github.com/Syndicate-International/TREC2025)** (co-developer): writes cited reports that help readers judge whether online news is trustworthy. 15% above the field median on supportive evidence.
 - **[attention-galaxy](https://github.com/mvanderbeek27/attention-galaxy)**: a live 3D galaxy of what Bluesky and Wikipedia are talking about, with topics discovered from the posts themselves.
