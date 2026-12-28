@@ -10,6 +10,10 @@ CS, math and data science at Siena University, graduating May 2027. I research L
 - **[attention-galaxy](https://github.com/mvanderbeek27/attention-galaxy)**: a live 3D galaxy of what Bluesky and Wikipedia are talking about, with topics discovered from the posts themselves.
 - **[receipt-splitter](https://github.com/mvanderbeek27/receipt-splitter)**: photo of a receipt in, a per-person split out. Claude reads the receipt; code checks the math in whole cents.
 
+## Homelab
+
+A Dell R630 running Proxmox VE: ZFS mirrored storage, a self-hosted VPN (Headscale) and Pi-hole, in Linux containers and VMs.
+
 ## Contact
 
 [Portfolio](https://maxwell-vanderbeek.me) | [LinkedIn](https://linkedin.com/in/maxwell-vanderbeek)
