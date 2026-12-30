@@ -12,7 +12,7 @@ CS, math and data science at Siena University, graduating May 2027. I research L
 
 ## Homelab
 
-A Dell R630 running Proxmox VE: ZFS mirrored storage, a self-hosted VPN (Headscale) and Pi-hole, in Linux containers and VMs.
+A Dell R630 running Proxmox VE: ZFS mirrored storage, a self-hosted VPN (Headscale) and Pi-hole, in Linux containers and VMs. Managed through its iDRAC: firmware updates, hardware event logs, remote console and boot media.
 
 ## Contact
 
